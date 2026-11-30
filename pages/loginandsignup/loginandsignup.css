@@ -14,15 +14,18 @@ html {
 }
 
 body {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
     background: #e5deed;
     color: #292239;
     font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
 }
+
+/* =========================
+   NAVBAR
+========================= */
 
 .navbar {
     display: flex;
@@ -30,6 +33,7 @@ body {
     justify-content: space-between;
     padding: 20px 6%;
     background: #211a30;
+    width: 100%;
 }
 
 .logo {
@@ -39,8 +43,7 @@ body {
     text-decoration: none;
 }
 
-.logo span,
-.footer .logo span {
+.logo span {
     color: #bda1ef;
 }
 
@@ -78,24 +81,33 @@ body {
 }
 
 .login-btn {
-    background-color:#bda1ef;
+    background: #bda1ef;
     color: #211a30;
 }
-.login-btn:hover{
+
+.login-btn:hover {
     color: white;
-    background:#4e327b ;
+    background: #4e327b;
 }
+
 .signup-btn {
     color: #211a30;
     background: #bda1ef;
 }
-.signup-btn:hover{
+
+.signup-btn:hover {
     color: white;
-    background:#4e327b ;
+    background: #4e327b;
 }
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
 .container {
     width: 90%;
     max-width: 700px;
+    margin: auto;
 }
 
 h2 {
@@ -104,7 +116,6 @@ h2 {
     margin-bottom: 30px;
 }
 
-
 /* =========================
    HIDE CHECKBOX
 ========================= */
@@ -112,7 +123,6 @@ h2 {
 #toggle {
     display: none;
 }
-
 
 /* =========================
    MAIN CARD
@@ -130,7 +140,6 @@ h2 {
 
     box-shadow: 0 10px 25px #211a3030;
 }
-
 
 /* =========================
    COMMON SCREEN CSS
@@ -151,14 +160,13 @@ h2 {
         opacity 0.8s ease;
 }
 
-
 /* =========================
    FORM CONTAINER
 ========================= */
 
 .form {
     width: 55%;
-    height: 100%;
+    height: 320px;
 
     padding: 25px;
 
@@ -171,12 +179,12 @@ h2 {
     gap: 15px;
 
     position: relative;
+    border-radius: 10px;
 }
 
 .form > * {
     position: relative;
 }
-
 
 /* =========================
    FORM ELEMENTS
@@ -213,7 +221,6 @@ h2 {
     color: #7047a8;
     font-size: 12px;
     text-decoration: none;
-
     transition: 0.3s ease;
 }
 
@@ -249,7 +256,6 @@ h2 {
     color: #292239;
 }
 
-
 /* =========================
    SIGN IN / SIGN UP LINKS
 ========================= */
@@ -268,7 +274,6 @@ h2 {
     color: #4e327b;
     text-decoration: underline;
 }
-
 
 /* =========================
    WELCOME SECTION
@@ -296,7 +301,6 @@ h2 {
     color: #bda1ef;
 }
 
-
 /* =========================
    LOGIN SCREEN
 ========================= */
@@ -310,13 +314,8 @@ h2 {
 }
 
 .login-screen .form {
-    padding-right: 50px;
-    width: 400px;
-    height: 320px;
-
-    border-radius: 10px;
+    padding-right: 35px;
 }
-
 
 /* =========================
    SIGNUP SCREEN
@@ -331,13 +330,8 @@ h2 {
 }
 
 .signup-screen .form {
-    padding-left: 50px;
-    width: 400px;
-    height: 320px;
-
-    border-radius: 10px;
+    padding-left: 35px;
 }
-
 
 /* =========================
    CLICK SIGN UP
@@ -359,69 +353,3 @@ h2 {
     pointer-events: auto;
 }
 
-
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
-
-@media (max-width: 650px) {
-
-    .container {
-        width: 95%;
-    }
-
-    .card {
-        height: 350px;
-    }
-
-    .screen {
-        padding: 10px;
-    }
-
-    .form {
-        padding: 12px;
-        gap: 12px;
-    }
-
-    .login-screen .form {
-        padding-right: 25px;
-        width: 55%;
-        height: 320px;
-    }
-
-    .signup-screen .form {
-        padding-left: 25px;
-        width: 55%;
-        height: 320px;
-    }
-
-    .form h3 {
-        font-size: 17px;
-    }
-
-    .form input {
-        font-size: 12px;
-        padding: 9px;
-    }
-
-    .form button {
-        padding: 10px;
-        font-size: 12px;
-    }
-
-    .form p {
-        font-size: 10px;
-    }
-
-    .welcome {
-        padding: 8px;
-    }
-
-    .welcome h1 {
-        font-size: 20px;
-    }
-
-    .welcome p {
-        font-size: 11px;
-    }
-}
